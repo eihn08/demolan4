@@ -1,0 +1,6 @@
+# Tối ưu cho Vercel Python Serverless Function (giữ dung lượng giải nén < 130MB / giới hạn 250MB của Vercel)
+# Các hàm tương quan Pearson/Spearman & kiểm định t đã có bản tính toán chính xác bằng numpy + math
+pandas>=2.2.0,<3.0.0
+numpy>=1.26.0,<3.0.0
+fastapi>=0.115.0,<1.0.0
+python-multipart>=0.0.12
